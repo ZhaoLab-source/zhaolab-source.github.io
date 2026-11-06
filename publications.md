@@ -9,9 +9,11 @@ permalink: /publications/
 
 #### 2026
 
-1. Gu Y, Fox M, Zhao D\*. A systematic review and meta-analysis of pharmacological and nonpharmacological interventions for autism spectrum disorder. Nature Mental Health. 2026 May 25. doi: [10.1038/s44220-026-00652-2](https://doi.org/10.1038/s44220-026-00652-2)
+1. Zhang W, Guo L, Gan H, Sang W, Ye Y, Tang C, Wu X, Zhao D, Zhao M, Jiang H. Deep brain stimulation of NAc/ALIC is linked to improved inhibitory control in alcohol use disorder. Psychiatry Clin Neurosci. 2026 Oct 11. doi: [10.1111/pcn.70149](https://doi.org/10.1111/pcn.70149). Epub ahead of print. PMID: [42860319](https://pubmed.ncbi.nlm.nih.gov/42860319/).
 
-2. Li Y, Pan Y\*, Zhao D\*. Understanding the neurobiology and computational mechanisms of social conformity: implications for psychiatric disorders. Biological Psychiatry. 2026 Mar 1;99(5):365-374. doi: [10.1016/j.biopsych.2025.05.011](https://doi.org/10.1016/j.biopsych.2025.05.011)
+2. Gu Y, Fox M, Zhao D\*. A systematic review and meta-analysis of pharmacological and nonpharmacological interventions for autism spectrum disorder. Nature Mental Health. 2026 May 25. doi: [10.1038/s44220-026-00652-2](https://doi.org/10.1038/s44220-026-00652-2)
+
+3. Li Y, Pan Y\*, Zhao D\*. Understanding the neurobiology and computational mechanisms of social conformity: implications for psychiatric disorders. Biological Psychiatry. 2026 Mar 1;99(5):365-374. doi: [10.1016/j.biopsych.2025.05.011](https://doi.org/10.1016/j.biopsych.2025.05.011)
 
 #### 2025
 
