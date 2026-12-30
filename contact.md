@@ -18,7 +18,7 @@ Shanghai Jiao Tong University School of Medicine, Shanghai, China
 We welcome motivated researchers to join us. Current openings:
 
 - Postdoctoral Position Available (2–4)
-- PhD Student Recruitment / PhD Opportunities (1 for 2025 – Shanghai Jiao Tong University School of Medicine)
+- PhD Student Recruitment / PhD Opportunities
 - Research Assistant / Technician Opening (1–2)
 - Internship Opportunities (1–2)
 
